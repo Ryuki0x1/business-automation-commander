@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "business-automation-commander",
+  "version": "0.1.0",
+  "description": "Discover, design, build and hand over business automations.",
+  "author": {"name": "Neelakanta Labs"},
+  "extensions": {"com.openai": {"interface": {"displayName": "Business Automation Commander", "shortDescription": "Plan and build automations", "longDescription": "A reusable workflow for businesses and agencies to discover, design, implement and hand over practical automations.", "developerName": "Neelakanta Labs", "category": "Business & Operations", "capabilities": [], "defaultPrompt": "Help me automate a business process."}}}
+}
